@@ -11,4 +11,4 @@ def test_dividir_resultado_decimal():
 
 def test_dividir_por_zero():
     # este teste vai falhar porque a função não trata divisão por zero
-    assert dividir(5, 0) == 0
+    assert dividir(5, 0) == 0 
